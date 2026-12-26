@@ -80,10 +80,16 @@ run_all.py            runs everything
 sql/                  the analysis, in numbered and commented SQL files
 src/                  Python for downloading, loading, resampling and the report
 tests/                small invented plays with known answers, plus checks on the real data
+assets/               StatsBomb logo, used for the credit
 outputs/              every result as a CSV file, by stage
 outputs/stage2/ten_corners.txt    10 corners event by event, to check by hand
 ```
 
 ## Credit
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hudl-statsbomb-logo-reversed.png">
+  <img src="assets/hudl-statsbomb-logo-default.png" alt="Hudl StatsBomb" width="300">
+</picture>
 
 Data: StatsBomb. This project is independent of StatsBomb.
