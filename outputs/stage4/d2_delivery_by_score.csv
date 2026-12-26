@@ -1,0 +1,10 @@
+score,delivery_type,corners,shot_pct,xg_per_100_corners,counter_20s_pct,note
+drawing,Inswinger,307,26.1,3.23,6.8,
+drawing,Outswinger,241,41.1,2.95,6.2,
+drawing,Short,129,25.6,1.68,2.3,
+losing,Inswinger,163,28.8,3.91,8.0,
+losing,Outswinger,126,34.1,4.56,7.9,
+losing,Short,46,28.3,1.6,2.2,too small
+winning,Inswinger,116,27.6,2.88,6.9,
+winning,Outswinger,79,34.2,2.27,5.1,
+winning,Short,61,19.7,3.03,3.3,

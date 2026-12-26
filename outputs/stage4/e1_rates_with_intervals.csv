@@ -1,0 +1,39 @@
+comparison,group,measure,corners,rate,note,low,high
+delivery,Direct shot,"corners with a shot, %",6,100.0,too small,,
+delivery,Direct shot,xG per 100 corners,6,0.018,too small,,
+delivery,Direct shot,"counter-attack within 20s, %",6,16.6667,too small,,
+delivery,Inswinger,"corners with a shot, %",586,27.1331,,23.3628,30.9783
+delivery,Inswinger,xG per 100 corners,586,3.3492,,2.6479,4.1027
+delivery,Inswinger,"counter-attack within 20s, %",586,7.1672,,5.2811,9.1696
+delivery,Long ground pass,"corners with a shot, %",37,43.2432,too small,,
+delivery,Long ground pass,xG per 100 corners,37,2.8807,too small,,
+delivery,Long ground pass,"counter-attack within 20s, %",37,5.4054,too small,,
+delivery,Outswinger,"corners with a shot, %",446,37.8924,,33.4975,42.3168
+delivery,Outswinger,xG per 100 corners,446,3.2844,,2.5985,4.0285
+delivery,Outswinger,"counter-attack within 20s, %",446,6.5022,,4.2959,8.8292
+delivery,Short,"corners with a shot, %",236,24.5763,,19.3548,29.9539
+delivery,Short,xG per 100 corners,236,2.0143,,1.1743,3.0753
+delivery,Short,"counter-attack within 20s, %",236,2.5424,,0.7968,4.8194
+delivery,Straight,"corners with a shot, %",43,37.2093,too small,,
+delivery,Straight,xG per 100 corners,43,3.2143,too small,,
+delivery,Straight,"counter-attack within 20s, %",43,4.6512,too small,,
+first contact,attack,"corners with a shot, %",333,74.4745,,69.7885,79.114
+first contact,attack,"shot after the first contact, %",333,17.7177,,13.2743,22.3643
+first contact,attack,xG per 100 corners,333,8.8554,,7.6145,10.1405
+first contact,attack,"counter-attack within 20s, %",333,5.1051,,2.8409,7.6246
+first contact,defence,"corners with a shot, %",692,13.8728,,11.2174,16.6421
+first contact,defence,"shot after the first contact, %",692,13.8728,,11.2174,16.6421
+first contact,defence,xG per 100 corners,692,0.8914,,0.5989,1.2473
+first contact,defence,"counter-attack within 20s, %",692,8.0925,,6.0273,10.3125
+first contact,none,"corners with a shot, %",50,0.0,,0.0,0.0
+first contact,none,"shot after the first contact, %",50,0.0,,0.0,0.0
+first contact,none,xG per 100 corners,50,0.0,,0.0,0.0
+first contact,none,"counter-attack within 20s, %",50,0.0,,0.0,0.0
+second ball,attack,"shot after the second ball, %",426,28.4038,,23.3502,33.4184
+second ball,attack,"counter-attack within 20s, %",426,3.2864,,1.5625,5.3012
+second ball,defence,"shot after the second ball, %",118,0.8475,,0.0,2.8777
+second ball,defence,"counter-attack within 20s, %",118,28.8136,,20.7921,37.2885
+second ball,no loose ball,"shot after the second ball, %",264,0.0,,0.0,0.0
+second ball,no loose ball,"counter-attack within 20s, %",264,9.0909,,5.4688,12.9825
+second ball,nobody,"shot after the second ball, %",267,0.0,,0.0,0.0
+second ball,nobody,"counter-attack within 20s, %",267,0.3745,,0.0,1.2048

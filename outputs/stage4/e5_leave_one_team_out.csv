@@ -1,0 +1,10 @@
+measure,group_a,group_b,lowest_difference,without_team_low,highest_difference,without_team_high
+"corners with a shot, %",Outswinger,Inswinger,9.7307,Netherlands,11.5743,Colombia
+xG per 100 corners,Outswinger,Inswinger,-0.2806,Austria,0.1041,Colombia
+"counter-attack within 20s, %",Outswinger,Inswinger,-1.1556,France,-0.2038,Portugal
+"corners with a shot, %",Short,Inswinger,-3.7766,Germany,-0.6276,France
+xG per 100 corners,Short,Inswinger,-1.7212,Romania,-1.1761,Argentina
+"counter-attack within 20s, %",Short,Inswinger,-5.3804,Brazil,-4.1818,Scotland
+"corners with a shot, %",Short,Outswinger,-14.5485,Germany,-11.9773,Brazil
+xG per 100 corners,Short,Outswinger,-1.6539,Romania,-1.0938,Austria
+"counter-attack within 20s, %",Short,Outswinger,-4.5409,Portugal,-3.5025,France

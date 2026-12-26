@@ -1,0 +1,185 @@
+All positions use the attacking team's view: they attack towards x = 120, and halfway is x = 60.
+'Pressure' events are hidden because they are not touches.
+
+====================================================================================================
+1. SHORT CORNER (1 of 178 like this)
+Paraguay corner v Costa Rica, Copa America 2024, 31:57 on the match clock (match 3939992, event 1055)
+Taker: Miguel Ángel Almirón Rejala | Delivery: Short
+First contact: attack (Julio César Enciso Espínola) | Second ball: no loose ball (None)
+Shots: 0 | xG: 0.000 | Goals: 0 | Counter in 10s: False, in 20s: False
+Window ended: time up: ball in play, after 10.0s
+
+ secs  team    event                                 player                                x     y  notes
+  1.0  attack  Ball Receipt*                         Julio César Enciso Espínola         115    77  <- FIRST CONTACT
+  1.0  attack  Carry                                 Julio César Enciso Espínola         115    77
+  2.0  attack  Pass                                  Julio César Enciso Espínola         115    77
+  3.0  attack  Ball Receipt*                         Miguel Ángel Almirón Rejala         105    74
+  3.0  attack  Carry                                 Miguel Ángel Almirón Rejala         105    74
+  3.2  attack  Pass                                  Miguel Ángel Almirón Rejala         105    74
+  5.6  attack  Ball Receipt*                         Mathías Adalberto Villasanti Rolón   86    63
+  5.6  attack  Carry                                 Mathías Adalberto Villasanti Rolón   86    63
+  7.0  attack  Pass                                  Mathías Adalberto Villasanti Rolón   86    63
+  8.0  attack  Ball Receipt*                         Julio César Enciso Espínola         100    75
+  8.0  attack  Carry                                 Julio César Enciso Espínola         100    75
+ 10.2  attack  Pass / Incomplete                     Julio César Enciso Espínola          99    74  (after 10s: counter-attacks only)
+ 10.8  defence Clearance                             Gerald Taylor                       107    57  (after 10s: counter-attacks only)
+ 15.2  attack  Pass / Recovery                       Néstor Rafael Giménez Florentín      58    44  (after 10s: counter-attacks only)
+ 17.5  attack  Ball Receipt*                         Rodrigo Mario Morínigo Acosta        30    43  (after 10s: counter-attacks only)
+
+====================================================================================================
+2. INSWINGER, ATTACK TOUCHES IT FIRST AND SHOOTS (1 of 93 like this)
+Jamaica corner v Ecuador, Copa America 2024, 71:33 on the match clock (match 3939980, event 2108)
+Taker: Gregory Leigh | Delivery: Inswinger
+First contact: attack (Shamar Nicholson) | Second ball: defence (Willian Joel Pacho Tenorio)
+Shots: 1 | xG: 0.108 | Goals: 0 | Counter in 10s: False, in 20s: False
+Window ended: time up: ball already dead, after 10.0s
+
+ secs  team    event                                 player                                x     y  notes
+  2.1  attack  Ball Receipt*                         Shamar Nicholson                    116    35  <- FIRST CONTACT
+  2.1  defence Duel / Aerial Lost                    Piero Martín Hincapié Reyna         115    36
+  2.1  attack  Shot / Open Play / Blocked            Shamar Nicholson                    116    35  xG 0.108
+  2.7  defence Block                                 Moisés Isaac Caicedo Corozo         119    41
+  2.7  defence Goal Keeper / Shot Faced              Alexander Domínguez Carabalí        118    38
+  4.2  defence Block                                 Alan Steven Franco Palma            106    36
+  4.2  attack  Ball Recovery                         Michael Hector                      107    36  tried but failed to win the ball
+  4.9  defence Ball Recovery                         Willian Joel Pacho Tenorio          112    42  <- SECOND BALL
+  4.9  defence Carry                                 Willian Joel Pacho Tenorio          112    42
+  6.1  defence Pass / Out                            Willian Joel Pacho Tenorio          105    39
+
+====================================================================================================
+3. OUTSWINGER CLEARED, ATTACK WINS THE SECOND BALL (1 of 172 like this)
+Germany corner v Hungary, Euro 2024, 44:27 on the match clock (match 3930168, event 1877)
+Taker: Toni Kroos | Delivery: Outswinger
+First contact: defence (Barnabás Varga) | Second ball: attack (Joshua Kimmich)
+Shots: 0 | xG: 0.000 | Goals: 0 | Counter in 10s: False, in 20s: False
+Window ended: time up: ball in play, after 10.0s
+
+ secs  team    event                                 player                                x     y  notes
+  1.4  attack  Ball Receipt* / Incomplete            Kai Havertz                         111    41
+  1.4  defence Clearance                             Barnabás Varga                      112    46  <- FIRST CONTACT
+  5.9  attack  Pass / Recovery                       Joshua Kimmich                       68    70  <- SECOND BALL
+  8.7  attack  Ball Receipt*                         Manuel Neuer                         35    52
+  8.7  attack  Carry                                 Manuel Neuer                         35    52
+ 11.4  attack  Pass                                  Manuel Neuer                         34    50  (after 10s: counter-attacks only)
+ 13.6  attack  Ball Receipt*                         Maximilian Mittelstädt               50    22  (after 10s: counter-attacks only)
+ 13.6  attack  Carry                                 Maximilian Mittelstädt               50    22  (after 10s: counter-attacks only)
+ 15.1  attack  Pass                                  Maximilian Mittelstädt               50    22  (after 10s: counter-attacks only)
+ 15.7  attack  Ball Receipt*                         Robert Andrich                       50    29  (after 10s: counter-attacks only)
+ 15.7  attack  Carry                                 Robert Andrich                       50    29  (after 10s: counter-attacks only)
+ 17.3  attack  Pass                                  Robert Andrich                       49    30  (after 10s: counter-attacks only)
+ 18.3  attack  Ball Receipt*                         Toni Kroos                           51    49  (after 10s: counter-attacks only)
+ 18.3  attack  Carry                                 Toni Kroos                           51    49  (after 10s: counter-attacks only)
+ 19.5  attack  Pass                                  Toni Kroos                           53    49  (after 10s: counter-attacks only)
+
+====================================================================================================
+4. CLEARED, DEFENCE WINS THE SECOND BALL (1 of 71 like this)
+Uruguay corner v Brazil, Copa America 2024, 50:38 on the match clock (match 3942415, event 1537)
+Taker: Diego Nicolás De La Cruz Arcosa | Delivery: Outswinger
+First contact: defence (Raphael Dias Belloli) | Second ball: defence (Endrick Felipe Moreira de Sousa)
+Shots: 0 | xG: 0.000 | Goals: 0 | Counter in 10s: False, in 20s: False
+Window ended: time up: ball already dead, after 10.0s
+
+ secs  team    event                                 player                                x     y  notes
+  1.2  defence Clearance                             Raphael Dias Belloli                116    45  <- FIRST CONTACT
+  4.0  defence Ball Recovery                         Endrick Felipe Moreira de Sousa      91    42  <- SECOND BALL
+  4.0  defence Carry                                 Endrick Felipe Moreira de Sousa      91    42
+  4.4  defence Dribble / Incomplete                  Endrick Felipe Moreira de Sousa      93    42
+  4.4  attack  Duel / Tackle / Lost In Play          Manuel Ugarte Ribeiro                93    42
+  4.4  attack  Foul Committed / Handball             Manuel Ugarte Ribeiro                89    47
+
+====================================================================================================
+5. HEADER DUEL WON BY THE ATTACK, THEN A SECOND BALL (1 of 69 like this)
+Uruguay corner v Brazil, Copa America 2024, 52:55 on the match clock (match 3942415, event 1588)
+Taker: Federico Santiago Valverde Dipetta | Delivery: Outswinger
+First contact: attack (Sebastián Enzo Cáceres Ramos) | Second ball: attack (Maximiliano Javier Araújo Vilches)
+Shots: 2 | xG: 0.098 | Goals: 0 | Counter in 10s: False, in 20s: False
+Window ended: time up: ball already dead, after 10.0s
+
+ secs  team    event                                 player                                x     y  notes
+  1.1  attack  Ball Receipt*                         Sebastián Enzo Cáceres Ramos        113    42  <- FIRST CONTACT
+  1.1  defence Duel / Aerial Lost                    Marcos Aoás Corrêa                  113    42
+  1.1  attack  Shot / Open Play / Blocked            Sebastián Enzo Cáceres Ramos        113    42  xG 0.090
+  1.2  defence Block                                 Marcos Aoás Corrêa                  114    42
+  1.4  defence Goal Keeper / Shot Faced              Alisson Ramsés Becker               119    41
+  3.7  attack  Ball Recovery                         Maximiliano Javier Araújo Vilches   106    23  <- SECOND BALL
+  3.8  attack  Shot / Open Play / Off T              Maximiliano Javier Araújo Vilches   104    21  xG 0.008
+  4.7  defence Goal Keeper / Shot Faced              Alisson Ramsés Becker               118    37
+
+====================================================================================================
+6. LOOSE BALL THAT NOBODY CONTROLS (1 of 181 like this)
+Turkey corner v Portugal, Euro 2024, 78:46 on the match clock (match 3930174, event 3128)
+Taker: Hakan Çalhanoğlu | Delivery: Outswinger
+First contact: defence (Kléper Laveran Lima Ferreira) | Second ball: nobody (None)
+Shots: 0 | xG: 0.000 | Goals: 0 | Counter in 10s: False, in 20s: False
+Window ended: time up: ball already dead, after 10.0s
+
+ secs  team    event                                 player                                x     y  notes
+  1.4  defence Clearance                             Kléper Laveran Lima Ferreira        113    41  <- FIRST CONTACT
+
+====================================================================================================
+7. GOAL AFTER MORE THAN ONE SHOT (1 of 9 like this)
+Canada corner v Uruguay, Copa America 2024, 20:59 on the match clock (match 3943076, event 689)
+Taker: Jacob Shaffelburg | Delivery: Inswinger
+First contact: attack (Moise Bombito) | Second ball: attack (Ismael Koné)
+Shots: 2 | xG: 0.314 | Goals: 1 | Counter in 10s: False, in 20s: False
+Window ended: goal, after 4.3s
+
+ secs  team    event                                 player                                x     y  notes
+  2.6  attack  Ball Receipt*                         Moise Bombito                       112    34  <- FIRST CONTACT
+  2.6  defence Duel / Aerial Lost                    José María Giménez de Vargas        112    34
+  2.6  attack  Shot / Open Play / Wayward            Moise Bombito                       112    34  xG 0.051
+  3.8  defence Goal Keeper / Shot Faced              Sergio Rochet Álvarez               118    38
+  4.1  attack  Ball Recovery                         Ismael Koné                         117    38  <- SECOND BALL
+  4.3  attack  Shot / Open Play / Goal               Ismael Koné                         115    36  xG 0.278
+
+====================================================================================================
+8. COUNTER-ATTACK (1 of 77 like this)
+France corner v Argentina, World Cup 2022, 51:04 on the match clock (match 3869685, event 2014)
+Taker: Antoine Griezmann | Delivery: Inswinger
+First contact: defence (Damián Emiliano Martínez) | Second ball: no loose ball (None)
+Shots: 0 | xG: 0.000 | Goals: 0 | Counter in 10s: False, in 20s: True
+Window ended: time up: ball in play, after 10.0s
+
+ secs  team    event                                 player                                x     y  notes
+  1.6  defence Goal Keeper / Collected / Success     Damián Emiliano Martínez            112    37  <- FIRST CONTACT
+  1.6  defence Carry                                 Damián Emiliano Martínez            112    37
+  6.7  defence Pass                                  Damián Emiliano Martínez            105    34
+  9.1  defence Ball Receipt*                         Ángel Fabián Di María Hernández      84     4
+  9.1  defence Carry                                 Ángel Fabián Di María Hernández      84     4
+ 15.1  defence Pass                                  Ángel Fabián Di María Hernández      49    14  (after 10s: counter-attacks only)
+ 16.5  defence Ball Receipt*                         Lionel Andrés Messi Cuccittini       28    19  (after 10s: counter-attacks only)
+ 16.5  defence Carry                                 Lionel Andrés Messi Cuccittini       28    19  (after 10s: counter-attacks only)
+ 17.6  defence Pass                                  Lionel Andrés Messi Cuccittini       28    19  (after 10s: counter-attacks only)
+ 19.8  defence Ball Receipt*                         Rodrigo Javier De Paul                8    10  (after 10s: counter-attacks only)
+ 19.8  defence Carry                                 Rodrigo Javier De Paul                8    10  (after 10s: counter-attacks only)
+
+====================================================================================================
+9. NO FIRST CONTACT (1 of 54 like this)
+Romania corner v Slovakia, Euro 2024, 85:44 on the match clock (match 3930183, event 2786)
+Taker: Dennis Man | Delivery: Inswinger
+First contact: none (None) | Second ball: no loose ball (None)
+Shots: 0 | xG: 0.000 | Goals: 0 | Counter in 10s: False, in 20s: False
+Window ended: time up: ball already dead, after 10.0s
+
+ secs  team    event                                 player                                x     y  notes
+  (nobody touched the ball: the corner went straight out of play)
+
+====================================================================================================
+10. CORNER HIT STRAIGHT AT GOAL (1 of 6 like this)
+Romania corner v Ukraine, Euro 2024, 38:43 on the match clock (match 3938638, event 1461)
+Taker: Nicolae Claudiu Stanciu | Delivery: Direct shot
+First contact: attack (Denis Mihai Drăguş) | Second ball: no loose ball (None)
+Shots: 1 | xG: 0.000 | Goals: 0 | Counter in 10s: False, in 20s: False
+Window ended: time up: ball in play, after 10.0s
+
+ secs  team    event                                 player                                x     y  notes
+  0.0  attack  Shot / Corner / Post                  Nicolae Claudiu Stanciu             120     1  xG 0.000
+  1.8  defence Goal Keeper / Shot Faced              Andriy Lunin                        118    39
+  6.6  attack  Ball Recovery                         Denis Mihai Drăguş                  112    78  <- FIRST CONTACT
+  6.6  attack  Carry                                 Denis Mihai Drăguş                  112    78
+ 13.3  defence Dribbled Past                         Oleksandr Zinchenko                 113    64  (after 10s: counter-attacks only)
+ 13.3  attack  Dribble / Incomplete                  Denis Mihai Drăguş                  113    64  (after 10s: counter-attacks only)
+ 14.0  defence Ball Recovery                         Mykhailo Mudryk                     112    61  (after 10s: counter-attacks only)
+ 14.0  defence Carry                                 Mykhailo Mudryk                     112    61  (after 10s: counter-attacks only)
+ 16.6  attack  Foul Committed                        Denis Mihai Drăguş                   98    61  (after 10s: counter-attacks only)
+ 16.6  defence Foul Won                              Mykhailo Mudryk                      98    61  (after 10s: counter-attacks only)

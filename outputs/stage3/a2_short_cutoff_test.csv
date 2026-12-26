@@ -1,0 +1,14 @@
+short_means,delivery,corners,shot_pct,xg_per_100_corners,counter_20s_pct
+under 15 yards,Inswinger,588,27.0,3.34,7.1
+under 15 yards,Outswinger,449,37.6,3.26,6.5
+under 15 yards,Short,158,24.1,2.42,2.5
+under 20 yards,Inswinger,587,27.1,3.34,7.2
+under 20 yards,Outswinger,448,37.7,3.27,6.5
+under 20 yards,Short,201,24.9,2.19,3.0
+under 25 yards,Inswinger,586,27.1,3.35,7.2
+under 25 yards,Outswinger,446,37.9,3.28,6.5
+under 25 yards,Short,236,24.6,2.01,2.5
+under 30 yards,Inswinger,555,28.1,3.52,7.4
+under 30 yards,Outswinger,439,37.8,3.27,6.6
+under 30 yards,Short,294,23.8,1.97,3.4
+any ground pass,Short,266,27.8,2.19,3.0

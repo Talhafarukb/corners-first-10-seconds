@@ -1,0 +1,10 @@
+tournament,delivery_type,corners,shot_pct,xg_per_100_corners,counter_20s_pct,note
+Copa America 2024,Inswinger,133,38.3,5.38,6.8,
+Copa America 2024,Outswinger,81,35.8,3.21,7.4,
+Copa America 2024,Short,42,21.4,1.09,2.4,too small
+Euro 2024,Inswinger,220,24.1,2.29,8.2,
+Euro 2024,Outswinger,160,43.8,3.58,5.0,
+Euro 2024,Short,97,27.8,2.85,3.1,
+World Cup 2022,Inswinger,233,23.6,3.19,6.4,
+World Cup 2022,Outswinger,205,34.1,3.08,7.3,
+World Cup 2022,Short,97,22.7,1.58,2.1,

@@ -1,0 +1,67 @@
+tournament,comparison,measure,group_a,group_b,corners_a,corners_b,rate_a,rate_b,difference,low,high,verdict
+Copa America 2024,delivery,"corners with a shot, %",Outswinger,Inswinger,81,133,35.8025,38.3459,-2.5434,-16.1188,9.5238,not clear
+Copa America 2024,delivery,xG per 100 corners,Outswinger,Inswinger,81,133,3.2081,5.3781,-2.17,-4.4939,-0.0755,clear
+Copa America 2024,delivery,"counter-attack within 20s, %",Outswinger,Inswinger,81,133,7.4074,6.7669,0.6405,-6.7764,9.0407,not clear
+Copa America 2024,delivery,"corners with a shot in 20s, %",Outswinger,Inswinger,81,133,40.7407,38.3459,2.3949,-11.4271,14.72,not clear
+Copa America 2024,delivery,xG per 100 corners in 20s,Outswinger,Inswinger,81,133,3.6328,5.4208,-1.7879,-3.8471,0.1584,not clear
+Copa America 2024,delivery,"attack touches it first, %",Outswinger,Inswinger,81,133,34.5679,36.0902,-1.5223,-13.6896,10.7782,not clear
+Copa America 2024,delivery,"corners with a shot, %",Short,Inswinger,42,133,,,,,,too small
+Copa America 2024,delivery,xG per 100 corners,Short,Inswinger,42,133,,,,,,too small
+Copa America 2024,delivery,"counter-attack within 20s, %",Short,Inswinger,42,133,,,,,,too small
+Copa America 2024,delivery,"corners with a shot in 20s, %",Short,Inswinger,42,133,,,,,,too small
+Copa America 2024,delivery,xG per 100 corners in 20s,Short,Inswinger,42,133,,,,,,too small
+Copa America 2024,delivery,"corners with a shot, %",Short,Outswinger,42,81,,,,,,too small
+Copa America 2024,delivery,xG per 100 corners,Short,Outswinger,42,81,,,,,,too small
+Copa America 2024,delivery,"counter-attack within 20s, %",Short,Outswinger,42,81,,,,,,too small
+Copa America 2024,delivery,"corners with a shot in 20s, %",Short,Outswinger,42,81,,,,,,too small
+Copa America 2024,delivery,xG per 100 corners in 20s,Short,Outswinger,42,81,,,,,,too small
+Copa America 2024,first contact,"corners with a shot, %",attack,defence,79,134,73.4177,17.1642,56.2535,46.5881,66.9452,clear
+Copa America 2024,first contact,xG per 100 corners,attack,defence,79,134,11.2083,0.6884,10.5198,8.1339,13.1764,clear
+Copa America 2024,first contact,"shot after the first contact, %",attack,defence,79,134,27.8481,17.1642,10.6839,-1.7426,24.1669,not clear
+Copa America 2024,first contact,"counter-attack within 20s, %",attack,defence,79,134,5.0633,8.9552,-3.8919,-11.7719,3.3838,not clear
+Copa America 2024,second ball,"shot after the second ball, %",attack,defence,88,25,,,,,,too small
+Copa America 2024,second ball,"counter-attack within 20s, %",attack,defence,88,25,,,,,,too small
+Euro 2024,delivery,"corners with a shot, %",Outswinger,Inswinger,160,220,43.75,24.0909,19.6591,11.0104,28.1999,clear
+Euro 2024,delivery,xG per 100 corners,Outswinger,Inswinger,160,220,3.5793,2.2899,1.2893,0.0587,2.6599,clear
+Euro 2024,delivery,"counter-attack within 20s, %",Outswinger,Inswinger,160,220,5.0,8.1818,-3.1818,-7.328,0.9618,not clear
+Euro 2024,delivery,"corners with a shot in 20s, %",Outswinger,Inswinger,160,220,46.875,28.1818,18.6932,9.9574,27.4744,clear
+Euro 2024,delivery,xG per 100 corners in 20s,Outswinger,Inswinger,160,220,4.0229,2.4506,1.5723,0.1467,3.1201,clear
+Euro 2024,delivery,"attack touches it first, %",Outswinger,Inswinger,160,220,41.875,21.3636,20.5114,12.6334,28.5306,clear
+Euro 2024,delivery,"corners with a shot, %",Short,Inswinger,97,220,27.8351,24.0909,3.7441,-6.0347,13.7986,not clear
+Euro 2024,delivery,xG per 100 corners,Short,Inswinger,97,220,2.8519,2.2899,0.562,-1.306,2.988,not clear
+Euro 2024,delivery,"counter-attack within 20s, %",Short,Inswinger,97,220,3.0928,8.1818,-5.089,-10.0,-0.0764,clear
+Euro 2024,delivery,"corners with a shot in 20s, %",Short,Inswinger,97,220,31.9588,28.1818,3.7769,-7.0136,14.1671,not clear
+Euro 2024,delivery,xG per 100 corners in 20s,Short,Inswinger,97,220,3.1286,2.4506,0.6781,-1.1921,3.0165,not clear
+Euro 2024,delivery,"corners with a shot, %",Short,Outswinger,97,160,27.8351,43.75,-15.9149,-26.7708,-5.4487,clear
+Euro 2024,delivery,xG per 100 corners,Short,Outswinger,97,160,2.8519,3.5793,-0.7273,-2.9527,1.9865,not clear
+Euro 2024,delivery,"counter-attack within 20s, %",Short,Outswinger,97,160,3.0928,5.0,-1.9072,-5.9385,2.5253,not clear
+Euro 2024,delivery,"corners with a shot in 20s, %",Short,Outswinger,97,160,31.9588,46.875,-14.9162,-27.3422,-3.5049,clear
+Euro 2024,delivery,xG per 100 corners in 20s,Short,Outswinger,97,160,3.1286,4.0229,-0.8943,-3.2616,1.8014,not clear
+Euro 2024,first contact,"corners with a shot, %",attack,defence,125,243,75.2,14.8148,60.3852,50.5912,69.8243,clear
+Euro 2024,first contact,xG per 100 corners,attack,defence,125,243,7.1003,0.8982,6.2021,4.6305,7.9387,clear
+Euro 2024,first contact,"shot after the first contact, %",attack,defence,125,243,13.6,14.8148,-1.2148,-8.391,6.486,not clear
+Euro 2024,first contact,"counter-attack within 20s, %",attack,defence,125,243,6.4,7.8189,-1.4189,-7.3012,4.4583,not clear
+Euro 2024,second ball,"shot after the second ball, %",attack,defence,152,37,,,,,,too small
+Euro 2024,second ball,"counter-attack within 20s, %",attack,defence,152,37,,,,,,too small
+World Cup 2022,delivery,"corners with a shot, %",Outswinger,Inswinger,205,233,34.1463,23.6052,10.5412,1.2894,20.1745,clear
+World Cup 2022,delivery,xG per 100 corners,Outswinger,Inswinger,205,233,3.0843,3.1914,-0.1071,-1.7515,1.4511,not clear
+World Cup 2022,delivery,"counter-attack within 20s, %",Outswinger,Inswinger,205,233,7.3171,6.4378,0.8793,-2.7605,4.2576,not clear
+World Cup 2022,delivery,"corners with a shot in 20s, %",Outswinger,Inswinger,205,233,38.5366,25.3219,13.2147,4.2587,22.4001,clear
+World Cup 2022,delivery,xG per 100 corners in 20s,Outswinger,Inswinger,205,233,4.1828,3.3141,0.8687,-1.0017,2.6911,not clear
+World Cup 2022,delivery,"attack touches it first, %",Outswinger,Inswinger,205,233,38.5366,16.7382,21.7984,12.4265,31.2879,clear
+World Cup 2022,delivery,"corners with a shot, %",Short,Inswinger,97,233,22.6804,23.6052,-0.9247,-11.4572,10.1879,not clear
+World Cup 2022,delivery,xG per 100 corners,Short,Inswinger,97,233,1.5774,3.1914,-1.614,-3.3417,0.0906,not clear
+World Cup 2022,delivery,"counter-attack within 20s, %",Short,Inswinger,97,233,2.0619,6.4378,-4.3759,-8.295,0.1946,not clear
+World Cup 2022,delivery,"corners with a shot in 20s, %",Short,Inswinger,97,233,24.7423,25.3219,-0.5796,-9.9924,9.6668,not clear
+World Cup 2022,delivery,xG per 100 corners in 20s,Short,Inswinger,97,233,1.6593,3.3141,-1.6548,-3.3489,0.0351,not clear
+World Cup 2022,delivery,"corners with a shot, %",Short,Outswinger,97,205,22.6804,34.1463,-11.4659,-22.4105,-0.3151,clear
+World Cup 2022,delivery,xG per 100 corners,Short,Outswinger,97,205,1.5774,3.0843,-1.5069,-2.9682,-0.0512,clear
+World Cup 2022,delivery,"counter-attack within 20s, %",Short,Outswinger,97,205,2.0619,7.3171,-5.2552,-9.5745,-0.2965,clear
+World Cup 2022,delivery,"corners with a shot in 20s, %",Short,Outswinger,97,205,24.7423,38.5366,-13.7943,-24.3542,-2.6623,clear
+World Cup 2022,delivery,xG per 100 corners in 20s,Short,Outswinger,97,205,1.6593,4.1828,-2.5235,-4.2915,-0.7846,clear
+World Cup 2022,first contact,"corners with a shot, %",attack,defence,129,315,74.4186,11.746,62.6726,53.8096,71.008,clear
+World Cup 2022,first contact,xG per 100 corners,attack,defence,129,315,9.1153,0.9725,8.1428,5.973,10.5824,clear
+World Cup 2022,first contact,"shot after the first contact, %",attack,defence,129,315,15.5039,11.746,3.7578,-3.6777,11.5613,not clear
+World Cup 2022,first contact,"counter-attack within 20s, %",attack,defence,129,315,3.876,7.9365,-4.0605,-8.061,0.2534,not clear
+World Cup 2022,second ball,"shot after the second ball, %",attack,defence,186,56,24.7312,1.7857,22.9455,13.9534,32.1433,clear
+World Cup 2022,second ball,"counter-attack within 20s, %",attack,defence,186,56,2.6882,32.1429,-29.4547,-42.4544,-15.9419,clear

@@ -1,0 +1,7 @@
+delivery_type,corners,corners_with_shot,shot_pct,total_xg,xg_per_100_corners,goals,penalties_won,note
+Inswinger,586,159,27.1,19.63,3.35,18,1,
+Outswinger,446,169,37.9,14.65,3.28,8,3,
+Short,236,58,24.6,4.75,2.01,6,0,
+Straight,43,16,37.2,1.38,3.21,0,0,too small
+Long ground pass,37,16,43.2,1.07,2.88,1,0,too small
+Direct shot,6,6,100.0,0.0,0.02,0,0,too small

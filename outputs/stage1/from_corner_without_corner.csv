@@ -1,0 +1,7 @@
+match_id,possession,period,minute,possession_team,events,what_happened
+3857258,30,1,12,Brazil,2,Shot > Goal Keeper
+3857264,57,1,32,Argentina,2,Shot > Goal Keeper
+3938638,59,1,38,Romania,6,Shot > Goal Keeper > Ball Recovery > Carry > Dribbled Past > Dribble
+3938645,140,2,82,Ukraine,3,Shot > Goal Keeper > Clearance
+3941021,61,1,42,Netherlands,2,Shot > Goal Keeper
+3942227,156,4,116,Switzerland,4,Shot > Goal Keeper > Duel > Clearance

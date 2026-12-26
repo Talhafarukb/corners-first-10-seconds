@@ -1,0 +1,8 @@
+problem,found
+matches with a gap in the event numbers,0
+events where the clock goes backwards,2
+corners not taken from a corner of the attacking end,0
+corners during a penalty shootout,0
+corners where the taker is not the team in possession,0
+"corners not labelled ""From Corner""",0
+"possessions labelled ""From Corner"" with no corner pass",6

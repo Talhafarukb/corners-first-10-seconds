@@ -1,0 +1,4 @@
+# Raw StatsBomb files and the database are rebuilt by the scripts, never committed
+data/
+__pycache__/
+.pytest_cache/

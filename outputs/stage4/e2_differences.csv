@@ -1,0 +1,23 @@
+comparison,measure,group_a,group_b,corners_a,corners_b,rate_a,rate_b,difference,low,high,verdict
+delivery,"corners with a shot, %",Outswinger,Inswinger,446,586,37.8924,27.1331,10.7593,4.7548,16.7211,clear
+delivery,xG per 100 corners,Outswinger,Inswinger,446,586,3.2844,3.3492,-0.0649,-1.047,0.9213,not clear
+delivery,"counter-attack within 20s, %",Outswinger,Inswinger,446,586,6.5022,7.1672,-0.665,-3.299,1.9877,not clear
+delivery,"corners with a shot in 20s, %",Outswinger,Inswinger,446,586,41.9283,29.3515,12.5767,6.6376,18.4505,clear
+delivery,xG per 100 corners in 20s,Outswinger,Inswinger,446,586,4.0256,3.468,0.5575,-0.5117,1.6641,not clear
+delivery,"attack touches it first, %",Outswinger,Inswinger,446,586,39.0135,22.8669,16.1466,10.3386,21.9132,clear
+delivery,"corners with a shot, %",Short,Inswinger,236,586,24.5763,27.1331,-2.5568,-9.3655,4.2973,not clear
+delivery,xG per 100 corners,Short,Inswinger,236,586,2.0143,3.3492,-1.3349,-2.5203,-0.0503,clear
+delivery,"counter-attack within 20s, %",Short,Inswinger,236,586,2.5424,7.1672,-4.6249,-7.3849,-1.6392,clear
+delivery,"corners with a shot in 20s, %",Short,Inswinger,236,586,27.1186,29.3515,-2.2329,-9.154,4.7165,not clear
+delivery,xG per 100 corners in 20s,Short,Inswinger,236,586,2.1617,3.468,-1.3063,-2.495,-0.028,clear
+delivery,"corners with a shot, %",Short,Outswinger,236,446,24.5763,37.8924,-13.3161,-20.3651,-6.306,clear
+delivery,xG per 100 corners,Short,Outswinger,236,446,2.0143,3.2844,-1.27,-2.437,-0.0193,clear
+delivery,"counter-attack within 20s, %",Short,Outswinger,236,446,2.5424,6.5022,-3.9599,-6.8317,-0.8465,clear
+delivery,"corners with a shot in 20s, %",Short,Outswinger,236,446,27.1186,41.9283,-14.8096,-22.2775,-7.3073,clear
+delivery,xG per 100 corners in 20s,Short,Outswinger,236,446,2.1617,4.0256,-1.8639,-3.1528,-0.5172,clear
+first contact,"corners with a shot, %",attack,defence,333,692,74.4745,13.8728,60.6016,55.0561,66.1445,clear
+first contact,xG per 100 corners,attack,defence,333,692,8.8554,0.8914,7.964,6.7025,9.2671,clear
+first contact,"shot after the first contact, %",attack,defence,333,692,17.7177,13.8728,3.8449,-1.2327,9.0323,not clear
+first contact,"counter-attack within 20s, %",attack,defence,333,692,5.1051,8.0925,-2.9874,-6.1546,0.1704,not clear
+second ball,"shot after the second ball, %",attack,defence,426,118,28.4038,0.8475,27.5563,21.9505,32.93,clear
+second ball,"counter-attack within 20s, %",attack,defence,426,118,3.2864,28.8136,-25.5272,-34.0994,-17.3017,clear

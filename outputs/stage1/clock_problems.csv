@@ -1,0 +1,3 @@
+match_id,event_index,period,previous_type,previous_seconds,event_type,period_seconds,seconds_backwards,seconds_since_last_corner
+3869685,3438,2,Pass,3215.867,Ball Receipt*,0.275,3215.592,66.7
+3869685,3975,3,Pass,962.515,Ball Receipt*,0.62,961.895,51.2

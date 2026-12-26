@@ -1,0 +1,5 @@
+first_contact,second_ball,corners,corners_with_shot_after,shot_after_pct,xg_after_per_100,note
+attack,attack,51,26,51.0,10.46,
+attack,defence,18,0,0.0,0.0,too small
+defence,attack,375,95,25.3,1.64,
+defence,defence,100,1,1.0,0.01,

@@ -1,0 +1,8 @@
+our_rule,if_failed_passes_count,corners
+attack,attack,421
+attack,defence,6
+defence,attack,20
+defence,defence,100
+nobody,attack,26
+nobody,defence,4
+nobody,nobody,240

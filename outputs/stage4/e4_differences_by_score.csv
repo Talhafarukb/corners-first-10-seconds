@@ -1,0 +1,67 @@
+score,comparison,measure,group_a,group_b,corners_a,corners_b,rate_a,rate_b,difference,low,high,verdict
+drawing,delivery,"corners with a shot, %",Outswinger,Inswinger,241,307,41.0788,26.0586,15.0202,7.147,22.8817,clear
+drawing,delivery,xG per 100 corners,Outswinger,Inswinger,241,307,2.9479,3.2294,-0.2814,-1.5633,0.897,not clear
+drawing,delivery,"counter-attack within 20s, %",Outswinger,Inswinger,241,307,6.2241,6.8404,-0.6163,-4.4167,3.1521,not clear
+drawing,delivery,"corners with a shot in 20s, %",Outswinger,Inswinger,241,307,45.6432,28.3388,17.3044,9.5222,25.2117,clear
+drawing,delivery,xG per 100 corners in 20s,Outswinger,Inswinger,241,307,3.5389,3.3566,0.1824,-1.1376,1.4433,not clear
+drawing,delivery,"attack touches it first, %",Outswinger,Inswinger,241,307,41.9087,22.1498,19.7589,11.717,27.6191,clear
+drawing,delivery,"corners with a shot, %",Short,Inswinger,129,307,25.5814,26.0586,-0.4772,-9.3699,8.8369,not clear
+drawing,delivery,xG per 100 corners,Short,Inswinger,129,307,1.6833,3.2294,-1.546,-2.949,-0.1419,clear
+drawing,delivery,"counter-attack within 20s, %",Short,Inswinger,129,307,2.3256,6.8404,-4.5148,-8.2788,-0.6658,clear
+drawing,delivery,"corners with a shot in 20s, %",Short,Inswinger,129,307,27.907,28.3388,-0.4318,-9.8115,9.0156,not clear
+drawing,delivery,xG per 100 corners in 20s,Short,Inswinger,129,307,1.8109,3.3566,-1.5456,-2.9559,-0.1456,clear
+drawing,delivery,"corners with a shot, %",Short,Outswinger,129,241,25.5814,41.0788,-15.4974,-24.1407,-6.9428,clear
+drawing,delivery,xG per 100 corners,Short,Outswinger,129,241,1.6833,2.9479,-1.2646,-2.2472,-0.2309,clear
+drawing,delivery,"counter-attack within 20s, %",Short,Outswinger,129,241,2.3256,6.2241,-3.8985,-7.9317,0.212,not clear
+drawing,delivery,"corners with a shot in 20s, %",Short,Outswinger,129,241,27.907,45.6432,-17.7362,-27.1906,-8.2872,clear
+drawing,delivery,xG per 100 corners in 20s,Short,Outswinger,129,241,1.8109,3.5389,-1.728,-2.8174,-0.6372,clear
+drawing,first contact,"corners with a shot, %",attack,defence,186,358,75.8065,13.9665,61.84,54.6545,68.9441,clear
+drawing,first contact,xG per 100 corners,attack,defence,186,358,8.25,0.8004,7.4496,5.8714,9.1824,clear
+drawing,first contact,"shot after the first contact, %",attack,defence,186,358,19.3548,13.9665,5.3884,-2.3107,13.2268,not clear
+drawing,first contact,"counter-attack within 20s, %",attack,defence,186,358,5.3763,7.2626,-1.8862,-5.9772,2.356,not clear
+drawing,second ball,"shot after the second ball, %",attack,defence,211,63,30.3318,0.0,30.3318,22.9358,37.6623,clear
+drawing,second ball,"counter-attack within 20s, %",attack,defence,211,63,3.3175,25.3968,-22.0793,-34.6305,-10.162,clear
+losing,delivery,"corners with a shot, %",Outswinger,Inswinger,126,163,34.127,28.8344,5.2926,-6.1657,16.3579,not clear
+losing,delivery,xG per 100 corners,Outswinger,Inswinger,126,163,4.5649,3.9084,0.6565,-1.8774,3.3313,not clear
+losing,delivery,"counter-attack within 20s, %",Outswinger,Inswinger,126,163,7.9365,7.9755,-0.039,-6.0821,6.1747,not clear
+losing,delivery,"corners with a shot in 20s, %",Outswinger,Inswinger,126,163,37.3016,31.2883,6.0132,-6.1874,17.4189,not clear
+losing,delivery,xG per 100 corners in 20s,Outswinger,Inswinger,126,163,5.9847,4.0147,1.97,-0.9604,4.9231,not clear
+losing,delivery,"attack touches it first, %",Outswinger,Inswinger,126,163,34.127,21.4724,12.6546,2.02,23.4189,clear
+losing,delivery,"corners with a shot, %",Short,Inswinger,46,163,,,,,,too small
+losing,delivery,xG per 100 corners,Short,Inswinger,46,163,,,,,,too small
+losing,delivery,"counter-attack within 20s, %",Short,Inswinger,46,163,,,,,,too small
+losing,delivery,"corners with a shot in 20s, %",Short,Inswinger,46,163,,,,,,too small
+losing,delivery,xG per 100 corners in 20s,Short,Inswinger,46,163,,,,,,too small
+losing,delivery,"corners with a shot, %",Short,Outswinger,46,126,,,,,,too small
+losing,delivery,xG per 100 corners,Short,Outswinger,46,126,,,,,,too small
+losing,delivery,"counter-attack within 20s, %",Short,Outswinger,46,126,,,,,,too small
+losing,delivery,"corners with a shot in 20s, %",Short,Outswinger,46,126,,,,,,too small
+losing,delivery,xG per 100 corners in 20s,Short,Outswinger,46,126,,,,,,too small
+losing,first contact,"corners with a shot, %",attack,defence,84,205,71.4286,16.0976,55.331,44.2477,65.5413,clear
+losing,first contact,xG per 100 corners,attack,defence,84,205,11.2091,1.4007,9.8084,6.4751,13.3611,clear
+losing,first contact,"shot after the first contact, %",attack,defence,84,205,20.2381,16.0976,4.1405,-5.6741,13.9986,not clear
+losing,first contact,"counter-attack within 20s, %",attack,defence,84,205,5.9524,9.2683,-3.3159,-9.5703,2.9837,not clear
+losing,second ball,"shot after the second ball, %",attack,defence,133,33,,,,,,too small
+losing,second ball,"counter-attack within 20s, %",attack,defence,133,33,,,,,,too small
+winning,delivery,"corners with a shot, %",Outswinger,Inswinger,79,116,34.1772,27.5862,6.591,-7.7936,22.7497,not clear
+winning,delivery,xG per 100 corners,Outswinger,Inswinger,79,116,2.2682,2.8808,-0.6126,-2.1074,0.9032,not clear
+winning,delivery,"counter-attack within 20s, %",Outswinger,Inswinger,79,116,5.0633,6.8966,-1.8333,-8.0819,4.0159,not clear
+winning,delivery,"corners with a shot in 20s, %",Outswinger,Inswinger,79,116,37.9747,29.3103,8.6643,-5.9854,24.4291,not clear
+winning,delivery,xG per 100 corners in 20s,Outswinger,Inswinger,79,116,2.3854,2.9949,-0.6095,-2.1214,0.9231,not clear
+winning,delivery,"attack touches it first, %",Outswinger,Inswinger,79,116,37.9747,26.7241,11.2505,-3.4484,26.0498,not clear
+winning,delivery,"corners with a shot, %",Short,Inswinger,61,116,19.6721,27.5862,-7.9141,-22.2959,7.6455,not clear
+winning,delivery,xG per 100 corners,Short,Inswinger,61,116,3.0276,2.8808,0.1468,-2.6618,3.879,not clear
+winning,delivery,"counter-attack within 20s, %",Short,Inswinger,61,116,3.2787,6.8966,-3.6179,-10.2566,3.5716,not clear
+winning,delivery,"corners with a shot in 20s, %",Short,Inswinger,61,116,22.9508,29.3103,-6.3595,-20.8187,9.0334,not clear
+winning,delivery,xG per 100 corners in 20s,Short,Inswinger,61,116,3.0973,2.9949,0.1024,-2.7039,3.8123,not clear
+winning,delivery,"corners with a shot, %",Short,Outswinger,61,79,19.6721,34.1772,-14.5051,-32.7753,3.8588,not clear
+winning,delivery,xG per 100 corners,Short,Outswinger,61,79,3.0276,2.2682,0.7594,-2.1016,4.615,not clear
+winning,delivery,"counter-attack within 20s, %",Short,Outswinger,61,79,3.2787,5.0633,-1.7846,-9.1745,6.0,not clear
+winning,delivery,"corners with a shot in 20s, %",Short,Outswinger,61,79,22.9508,37.9747,-15.0239,-32.2225,2.8735,not clear
+winning,delivery,xG per 100 corners in 20s,Short,Outswinger,61,79,3.0973,2.3854,0.7119,-2.1083,4.5562,not clear
+winning,first contact,"corners with a shot, %",attack,defence,63,129,74.6032,10.0775,64.5257,50.3442,76.8067,clear
+winning,first contact,xG per 100 corners,attack,defence,63,129,7.5046,0.3344,7.1702,5.3051,9.2884,clear
+winning,first contact,"shot after the first contact, %",attack,defence,63,129,9.5238,10.0775,-0.5537,-9.9381,8.9081,not clear
+winning,first contact,"counter-attack within 20s, %",attack,defence,63,129,3.1746,8.5271,-5.3525,-11.4087,0.3082,not clear
+winning,second ball,"shot after the second ball, %",attack,defence,82,22,,,,,,too small
+winning,second ball,"counter-attack within 20s, %",attack,defence,82,22,,,,,,too small
