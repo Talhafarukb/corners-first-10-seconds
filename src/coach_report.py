@@ -10,7 +10,7 @@ matplotlib.use("Agg")  # draw to files, no window needed
 import matplotlib.pyplot as plt
 import pandas as pd
 
-from config import OUTPUT_DIR
+from config import OUTPUT_DIR, ROOT
 
 FOLDER = OUTPUT_DIR / "stage5"
 BLUE, ORANGE = "#257de0", "#f47230"          # corner-taking team, opponents
@@ -183,6 +183,13 @@ def main():
           "The training ideas are suggestions and have not been tested.", 8.4, GREY, width=128)
     write(fig, LEFT, 0.030, "Data: StatsBomb open data (github.com/statsbomb/open-data). "
           "Analysis and page are independent of StatsBomb.", 7.5, GREY)
+    # StatsBomb asks for its logo on published work. Keep its original shape (2258 x 344).
+    logo = plt.imread(ROOT / "assets" / "hudl-statsbomb-logo-default.png")
+    width = 0.19
+    height = width * (8.27 / 11.69) * logo.shape[0] / logo.shape[1]
+    ax = fig.add_axes([RIGHT - width, 0.0145, width, height])
+    ax.imshow(logo, aspect="auto", interpolation="antialiased")
+    ax.axis("off")
 
     # No creation date, so the same data always gives an identical file
     fig.savefig(FOLDER / "coach_report.pdf",
